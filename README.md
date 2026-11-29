@@ -2,7 +2,7 @@
 
 # Hi, I'm Aleksander 👋
 
-**Automation and Robotics Student · AGH University of Science and Technology, Kraków**
+**Automation and Robotics Student · AGH University · Technical Services Intern at Philip Morris International**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aleksander-m%C5%82ynarski/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aleksander-mlynarski.github.io/)
@@ -12,25 +12,34 @@
 
 ## About Me
 
-I write engineering-grade C++ and Python for autonomous systems — currently building the navigation brain of an unmanned surface vessel at AGH Solar Boat, a student research team at AGH UST.
+Third-year Automation and Robotics student at AGH University of Science and Technology in Kraków. I split my time between a production internship and autonomy software.
 
-On that project I design and implement the full decision-making stack: behavior trees in BehaviorTree.CPP v4, sensor-driven waypoint logic, and ROS 2 node architecture that has to work on real hardware in competition conditions.
+At Philip Morris International I am a Technical Services intern. Most of the work is industrial vision systems, then data analysis and looking for new solutions.
 
-I also maintain a portfolio of projects in algorithms, numerical methods, computer vision, and C++ systems programming — skills that map directly onto perception, planning, and reliable onboard software.
+At AGH Solar Boat I am a Software Engineer. I design and integrate autonomy software in ROS 2 (C++ and Python): nodes, launch files, behaviour-tree decision logic, and unit tests. The stack runs in Docker and ships through GitLab CI.
+
+Coursework covers PLC programming (LD, ST, FBD in TIA Portal), industrial robots (Fanuc, Epson), modelling in MATLAB/Simulink, and computer networks.
 
 - 🏆 Two-time finalist of the Physics Olympiad — awarded the Diamond Index of AGH University
-- 🔭 Currently focused on: ROS 2, BehaviorTree.CPP v4, C++
-- 🎯 Looking for: an internship in Robotics Software, C++/Python development, or autonomous systems
+- 🔭 Currently: industrial vision at PMI, ROS 2 autonomy at AGH Solar Boat, PLC in TIA Portal
+- 🎯 Looking for: an internship in Engineering, Corporate Technology Center (R&D), or IT & Digital — 20+ hours/week
 - 🌍 English C1, German C1 (Deutsches Sprachdiplom II)
+
+## 🏭 Philip Morris International
+
+Technical Services intern in Kraków, since September 2026.
+
+- Industrial vision systems: camera setup and training, troubleshooting, practical fixes on the line
+- Data analysis and looking for new solutions
+- Technical documentation and work with engineering teams
 
 ## 🚤 AGH Solar Boat
 
-Student research team building an autonomous unmanned surface vessel at AGH UST.
+Student research team building an autonomous unmanned surface vessel at AGH UST. Software Engineer since October 2025.
 
-- Designing the onboard navigation and decision-making stack with BehaviorTree.CPP v4
-- Developing ROS 2 nodes for sensor-driven waypoint logic and mission execution
-- Integrating autonomy software with real vessel hardware for field and competition testing
-- Working in a cross-functional team across software, electronics, and mechanical systems
+- Design and integrate autonomy software in ROS 2 (C++/Python): nodes, launch files, inter-module communication
+- Behaviour-tree decision logic, with unit tests on critical modules (pytest)
+- Docker development environments and GitLab collaboration (CI, merge requests, code review)
 
 ## 💻 Featured Projects
 
@@ -62,9 +71,15 @@ DevOps and Tooling
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
+Automation
+
+![TIA Portal](https://img.shields.io/badge/TIA%20Portal-009999?style=for-the-badge&logo=siemens&logoColor=white)
+![PLC](https://img.shields.io/badge/PLC%20LD%20%C2%B7%20ST%20%C2%B7%20FBD-1491A8?style=for-the-badge)
+
 Engineering and Simulation
 
 ![MATLAB](https://img.shields.io/badge/MATLAB-E67300?style=for-the-badge&logo=mathworks&logoColor=white)
+![Simulink](https://img.shields.io/badge/Simulink-D45F1C?style=for-the-badge&logo=mathworks&logoColor=white)
 ![Autodesk Inventor](https://img.shields.io/badge/Autodesk%20Inventor-FF6600?style=for-the-badge&logo=autodesk&logoColor=white)
 
 Scientific Computing and ML
@@ -78,6 +93,6 @@ Scientific Computing and ML
 
 <div align="center">
 
-Open to internship opportunities · Kraków, Poland
+Open to internships in Engineering, R&D, and IT & Digital · 20+ h/week · Kraków, Poland
 
 </div>
