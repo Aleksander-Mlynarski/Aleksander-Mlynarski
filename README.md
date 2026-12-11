@@ -2,7 +2,7 @@
 
 # Hi, I'm Aleksander 👋
 
-**Automation and Robotics Student · AGH University · Technical Services Intern at Philip Morris International**
+**Automation & Robotics Student at AGH University · Technical Services Intern at Philip Morris International**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aleksander-m%C5%82ynarski/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aleksander-mlynarski.github.io/)
@@ -12,87 +12,51 @@
 
 ## About Me
 
-Third-year Automation and Robotics student at AGH University of Science and Technology in Kraków. I split my time between a production internship and autonomy software.
+Penultimate-year Automation and Robotics student at AGH University of Science and Technology in Kraków (graduating 2028, GPA 4.43/5.0). I write Python and C++, splitting my time between industrial production monitoring and software engineering.
 
-At Philip Morris International I am a Technical Services intern. Most of the work is industrial vision systems, then data analysis and looking for new solutions.
-
-At AGH Solar Boat I am a Software Engineer. I design and integrate autonomy software in ROS 2 (C++ and Python): nodes, launch files, behaviour-tree decision logic, and unit tests. The stack runs in Docker and ships through GitLab CI.
-
-Coursework covers PLC programming (LD, ST, FBD in TIA Portal), industrial robots (Fanuc, Epson), modelling in MATLAB/Simulink, and computer networks.
-
-- 🏆 Two-time finalist of the Physics Olympiad — awarded the Diamond Index of AGH University
-- 🔭 Currently: industrial vision at PMI, ROS 2 autonomy at AGH Solar Boat, PLC in TIA Portal
-- 🎯 Looking for: an internship in Engineering, Corporate Technology Center (R&D), or IT & Digital — 20+ hours/week
-- 🌍 English C1, German C1 (Deutsches Sprachdiplom II)
-
-## 🏭 Philip Morris International
-
-Technical Services intern in Kraków, since September 2026.
-
-- Industrial vision systems: camera setup and training, troubleshooting, practical fixes on the line
-- Data analysis and looking for new solutions
-- Technical documentation and work with engineering teams
-
-## 🚤 AGH Solar Boat
-
-Student research team building an autonomous unmanned surface vessel at AGH UST. Software Engineer since October 2025.
-
-- Design and integrate autonomy software in ROS 2 (C++/Python): nodes, launch files, inter-module communication
-- Behaviour-tree decision logic, with unit tests on critical modules (pytest)
-- Docker development environments and GitLab collaboration (CI, merge requests, code review)
+- 🏆 Two-time finalist of the Polish Physics Olympiad (AGH Diamond Index)
+- 🏭 **Philip Morris International** *(Technical Services Intern, since Sep 2026)* — set up and retrain industrial vision cameras on a live production line, investigate missed defects and false rejects, and use yield data to separate normal variation from real faults
+- 🚤 **AGH Solar Boat** *(Software Engineer, since Oct 2025)* — develop ROS 2 modules in C++ and Python, write `pytest` unit tests for decision logic, and work in Docker with GitLab CI and code reviews
+- 🌍 Polish (native), English (C1), German (C1 — DSD II)
 
 ## 💻 Featured Projects
 
-| Project | Stack | What it shows |
-|---------|-------|---------------|
-| [Algorithms-and-Data-Structures](https://github.com/Aleksander-Mlynarski/Algorithms-and-Data-Structures) | Python | Core CS fundamentals — data structures and classic algorithms |
-| [tsp-solver](https://github.com/Aleksander-Mlynarski/tsp-solver) | C++ | Route optimization, heuristics, performance-oriented C++ |
-| [Metody Numeryczne](https://github.com/Aleksander-Mlynarski/Metody-Numeryczne) | Python, NumPy, SciPy, pytest | Numerical methods — linear algebra, integration, ODEs, unit-tested labs |
-| [image-processing-cv](https://github.com/Aleksander-Mlynarski/image-processing-cv) | Python, OpenCV, Jupyter | Image processing and computer vision pipelines |
-| [NetSim](https://github.com/Aleksander-Mlynarski/NetSim) | C++ | Network simulation and low-level systems programming |
-| [The-Stoic-Letter](https://github.com/Aleksander-Mlynarski/The-Stoic-Letter) | Python | Personal side project — end-to-end app built outside coursework |
+| Project | Stack | Description |
+|---------|-------|-------------|
+| **[Cryptography & Integrity Checks](https://github.com/Aleksander-Mlynarski/TWOJA-NAZWA-REPO)** | Python, `cryptography`, Git | SHA-256 integrity checks, RSA-2048/PSS signatures, trusted timestamps, and signed Git commits |
+| **[NetSim](https://github.com/Aleksander-Mlynarski/NetSim)** | C++, CMake, Docker | Discrete-event simulator with input validation, unit and end-to-end tests in a containerised build |
+| **[tsp-solver](https://github.com/Aleksander-Mlynarski/tsp-solver)** | C++ | Travelling Salesman Problem solver focused on heuristics and performance |
+| **[Algorithms & Data Structures](https://github.com/Aleksander-Mlynarski/Algorithms-and-Data-Structures)** | Python | Core CS data structures and classic algorithms |
+| **[Numerical Methods](https://github.com/Aleksander-Mlynarski/Metody-Numeryczne)** | Python, NumPy, SciPy, pytest | Linear algebra, numerical integration, and ODE labs covered by unit tests |
+| **[Computer Vision Pipelines](https://github.com/Aleksander-Mlynarski/image-processing-cv)** | Python, OpenCV, Jupyter | Image preprocessing, segmentation, and classification notebooks |
 
 ## 🛠 Tech Stack
 
-Languages
+**Languages & Testing**
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 
-Robotics and Systems
+**Systems & DevOps**
 
-![ROS 2](https://img.shields.io/badge/ROS%202-22314E?style=for-the-badge&logo=ros&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-DevOps and Tooling
-
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![ROS 2](https://img.shields.io/badge/ROS%202-22314E?style=for-the-badge&logo=ros&logoColor=white)
 
-Automation
-
-![TIA Portal](https://img.shields.io/badge/TIA%20Portal-009999?style=for-the-badge&logo=siemens&logoColor=white)
-![PLC](https://img.shields.io/badge/PLC%20LD%20%C2%B7%20ST%20%C2%B7%20FBD-1491A8?style=for-the-badge)
-
-Engineering and Simulation
-
-![MATLAB](https://img.shields.io/badge/MATLAB-E67300?style=for-the-badge&logo=mathworks&logoColor=white)
-![Simulink](https://img.shields.io/badge/Simulink-D45F1C?style=for-the-badge&logo=mathworks&logoColor=white)
-![Autodesk Inventor](https://img.shields.io/badge/Autodesk%20Inventor-FF6600?style=for-the-badge&logo=autodesk&logoColor=white)
-
-Scientific Computing and ML
+**Data & Scientific Computing**
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=plotly&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 
 <div align="center">
 
-Open to internships in Engineering, R&D, and IT & Digital · 20+ h/week · Kraków, Poland
+Open to full-time Summer 2027 internships in Software Engineering, Data & Information Security · Open to relocation
 
 </div>
